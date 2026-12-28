@@ -30,6 +30,22 @@
       "versionCode": 1,
       "changelog": "- Erstveröffentlichung von idkAppStore\n- Material 3 mit Dynamic Colors (Material You) für Android 17\n- In-App-APK-Downloader mit Fortschrittsbalken und PackageInstaller.Session-API\n- Automatische Update-Erkennung und Self-Update-Unterstützung",
       "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/appstore-v1.0.0/idkAppStore-v1.0.0.apk"
+    },
+    {
+      "packageName": "com.idkserver.idknoises",
+      "name": "idkNoises",
+      "tagline": "48-kHz-Klangwelten für Fokus, Schlaf, Brain Reset & Gym Hardtekk",
+      "description": "idkNoises ist eine native Android-Audio-App von idkServer mit mathematisch in Echtzeit synthetisierten 48-kHz-Klangwelten – von Fokus-, Ruhe-, Schlaf- und 3D-ASMR-Räumen über HearID-Gehörkalibrierung und Brain Reset (432 Hz Golden Ratio, Binaural, Isochron & 8D) bis zur prozeduralen Gym-Hardtekk-Engine mit PR-Drop.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_3.png"
+      ],
+      "versionName": "0.2.0",
+      "versionCode": 2,
+      "changelog": "- Neue prozedurale 48-kHz-Gym-Hardtekk-Engine (Ost-Tekk-Kick, Offbeat-Bass, 909-Drums, Acid 303 & PR-Drop)\n- Brain Reset Sounds integriert (PCM-Binaural, Isochron, 432 Hz Golden Ratio, 8D-Raumklang & Cymatics-Visualizer)\n- Neues Google-White-UI-Redesign mit klaren Akzentfarben\n- 100 % lokal synthetisierte Fokus-, Ruhe-, Schlaf- & ASMR-Klangwelten mit HearID-Kalibrierung",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idknoises-v0.2.0/idkNoises-v0.2.0.apk"
     }
   ]
 }
