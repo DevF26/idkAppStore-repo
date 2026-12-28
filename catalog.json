@@ -1,22 +1,6 @@
 {
   "apps": [
     {
-      "packageName": "com.idkserver.tensortycoon",
-      "name": "TensorTycoon",
-      "tagline": "Baue und skaliere dein eigenes KI-Rechenzentrum",
-      "description": "Starte mit einer einzigen Workstation und baue Schritt für Schritt dein globales KI-Rechenzentrum auf. Investiere in moderne Beschleuniger, optimiere Energie- und Kühlsysteme, trainiere immer größere Modelle und dominiere die Benchmark-Ranglisten.",
-      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_3.png"
-      ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von TensorTycoon\n- Vollständiger Upgrade-Baum für GPUs, TPUs und Kühlung\n- Offline-Fortschritt und Cloud-kompatible Speicherstände",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/tensortycoon-v1.0.0/tensortycoon-v1.0.0.apk"
-    },
-    {
       "packageName": "com.idkserver.appstore",
       "name": "idkAppStore",
       "tagline": "Der offizielle Material-You-Store für idkServer Apps",
@@ -24,12 +8,29 @@
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_2.png"
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_3.png"
       ],
       "versionName": "1.0.0",
       "versionCode": 1,
       "changelog": "- Erstveröffentlichung von idkAppStore\n- Material 3 mit Dynamic Colors (Material You) für Android 17\n- In-App-APK-Downloader mit Fortschrittsbalken und PackageInstaller.Session-API\n- Automatische Update-Erkennung und Self-Update-Unterstützung",
       "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/appstore-v1.0.0/idkAppStore-v1.0.0.apk"
+    },
+    {
+      "packageName": "com.idkserver.tensortycoon",
+      "name": "TensorTycoon!",
+      "tagline": "Baue Silizium, skaliere 19\"-Racks & dominiere die KI-Arena",
+      "description": "Native Android-Neuauflage von TensorTycoon! in Kotlin & Jetpack Compose mit Material Design 3 Expressive. Bestücke animierte 19\"-Server-Racks mit GPUs, TPUs, RAM und Kühlung, entwirf eigene 14nm- bis 2nm-KI-Chips im interaktiven Silicon Studio (Hardware, Die Shot & Thermal), trainiere Foundation-Modelle und tritt in Echtzeit-Benchmarks gegen Konkurrenten an.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_3.png"
+      ],
+      "versionName": "3.1.1",
+      "versionCode": 11,
+      "changelog": "- Native Android-Version (Kotlin & Jetpack Compose, Material 3 Expressive)\n- Interaktive 19\"-EIA-310-Server-Racks, Echtzeit-Telemetrie & Live-Inferenz-Traffic\n- Custom Silicon Studio mit Hardware-Ansicht, Die Shot, Thermal-Map & Lithografie-Nodes\n- Cloud-Sync, B2B-Verträge, KI-Arena-Battles & Offline-Fortschritt",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/tensortycoon-v3.1.1/TensorTycoon-v3.1.1.apk"
     },
     {
       "packageName": "com.idkserver.idknoises",
@@ -46,6 +47,86 @@
       "versionCode": 2,
       "changelog": "- Neue prozedurale 48-kHz-Gym-Hardtekk-Engine (Ost-Tekk-Kick, Offbeat-Bass, 909-Drums, Acid 303 & PR-Drop)\n- Brain Reset Sounds integriert (PCM-Binaural, Isochron, 432 Hz Golden Ratio, 8D-Raumklang & Cymatics-Visualizer)\n- Neues Google-White-UI-Redesign mit klaren Akzentfarben\n- 100 % lokal synthetisierte Fokus-, Ruhe-, Schlaf- & ASMR-Klangwelten mit HearID-Kalibrierung",
       "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idknoises-v0.2.0/idkNoises-v0.2.0.apk"
+    },
+    {
+      "packageName": "com.idkserver.idkjetsim",
+      "name": "idkJetSim",
+      "tagline": "3D-Kampfjet-Flugsimulator mit Flugzeugträger, Hangar & KI-Funk",
+      "description": "Starte per EMALS-Katapult vom Flugzeugträger CVN-78 oder von der Küsten-Airbase in eine prozedurale Fjord-Welt. Steuere 16 Kampfjets mit 7 Lackierungen (u. a. JAS 39E Gripen, EF2000, F-14D, F/A-18E), nutze 3D-Cockpit, Kampf-HUD, Radar, Raketen, Flares, Missionen sowie optionalen NATO-ATC-/AWACS-KI-Funk per Gemini Live.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_3.png"
+      ],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von idkJetSim (arm64-v8a)\n- 16 Kampfjets, 7 Lackierungen, Flugzeugträger CVN-78 & Küsten-Airbase\n- Missionen, Freiflug, Kampf-HUD, Radar, Waffen & 3D-Cockpit\n- Optionaler NATO-ATC-/AWACS-Funk via Gemini Live & Cloud-Speicherstand",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkjetsim-v1.0.0/idkJetSim-v1.0.0.apk"
+    },
+    {
+      "packageName": "dev.goodpixel.app",
+      "name": "GoodPixel",
+      "tagline": "Die modulare Anpassungs-Suite für Google Pixel – ganz ohne Root",
+      "description": "GoodPixel bringt beliebte Power-User-Anpassungen im nativen Material-You-Design auf Pixel-Smartphones: Seitenpanels (Apps, Split-Paare, Smart Tools & Rechner), Lockscreen & NowBar (Live-Kapsel für Medien, Timer & Laden), QuickStar (Statusleisten-Icons & Power-Tiles) sowie Sound Assistant (Lautstärke-Overlay, App-Profile & Live-Mixer) über Bedienungshilfen und optional Shizuku.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_3.png"
+      ],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von GoodPixel (signierter Release-Build)\n- 4 Kern-Module: Seitenpanels, Lockscreen & NowBar, QuickStar und Sound Assistant\n- Live-Vorschau für NowBar-Kapsel & Material-You-Lautstärke-Overlay\n- Läuft komplett ohne Root mit Bedienungshilfe & optionaler Shizuku-Unterstützung",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/goodpixel-v1.0.0/GoodPixel-v1.0.0.apk"
+    },
+    {
+      "packageName": "com.franek.gemoreo",
+      "name": "Spark8",
+      "tagline": "Dein schneller Gemini- & Gemma-KI-Assistent für Chat & Live-Voice",
+      "description": "Spark8 kombiniert Text-Chat (u. a. Gemma 4 & Gemini über deinen eigenen Google-AI-Studio-Key) mit Echtzeit-Voice-Gesprächen, Live-Übersetzung und Transkription. Erstelle eigene Sparks (Personas & System-Prompts), analysiere Fotos und PDFs, nutze den Entscheidungs-Helfer und starte Spark8 direkt als System-Assistent, Quick-Settings-Tile oder Homescreen-Widget.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_3.png"
+      ],
+      "versionName": "1.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von Spark8 (signierter Release-Build)\n- KI-Chat mit eigenem Google AI Studio API-Key, Markdown & Foto-/PDF-Analyse\n- Live-Voice-Modus (Gespräch, Übersetzen & Transkript) mit Stimmenauswahl\n- Anpassbare Sparks (Personas), Schnell-Check, Quick-Settings-Tile & Widget",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/spark8-v1.0/Spark8-v1.0.apk"
+    },
+    {
+      "packageName": "de.teeneid.wallet",
+      "name": "TEENeID",
+      "tagline": "Verschlüsselte Ausweis- & Gesundheitskarten-Wallet mit NFC & Biometrie",
+      "description": "TEENeID speichert digitale Kopien von Personalausweis, Reisepass und elektronischer Gesundheitskarte (eGK) lokal und verschlüsselt auf deinem Gerät. Liest ePassport-/ICAO-9303-Chips per NFC sowie MRZ-Zeilen und QR-/Barcodes über die Kamera, bietet einen schnellen Altersnachweis (14+/16+/18+), verschlüsselte Backups sowie Biometrie- & Screenshot-Schutz.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_3.png"
+      ],
+      "versionName": "1.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von TEENeID (signierter Release-Build)\n- Digitale Kartenansichten für Personalausweis, Reisepass & Krankenkassenkarten (eGK)\n- NFC-Auslesung (ICAO 9303), Kamera-MRZ-/Barcode-Scanner & Unterschriften-Pad\n- Altersnachweis-Ansicht, verschlüsselter Backup-Export/Import, Biometrie- & FLAG_SECURE-Schutz",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/teeneid-v1.0/TEENeID-v1.0.apk"
+    },
+    {
+      "packageName": "com.franekporombka.kitolino",
+      "name": "Kitolino",
+      "tagline": "Kontrastreicher E-Ink-Launcher & EPUB-Reader mit Calibre-OPDS-Sync",
+      "description": "Kitolino ist ein schlanker, für E-Ink-Displays (z. B. Tolino Shine 3) optimierter Launcher und E-Book-Reader in klarem Schwarz-Weiß. Verwalte deine lokale EPUB-Bibliothek mit Lesefortschritt, Filtern und Sortierung, synchronisiere Bücher kabellos per Calibre-OPDS im WLAN und steuere Beleuchtung, WLAN, E-Ink-Refresh und installierte Apps direkt über die Schnelleinstellungen.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_3.png"
+      ],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von Kitolino (signierter Release-Build)\n- E-Ink-optimierte Bibliothek mit Zuletzt-gelesen-Karte, Filtern & Sortierung\n- Integrierter EPUB-Reader, lokaler Bibliotheks-Scanner & Calibre-WLAN-Sync (OPDS)\n- Schnelleinstellungen für Frontlight, WLAN, E-Ink-Refresh & App-Drawer",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/kitolino-v1.0.0/Kitolino-v1.0.0.apk"
     }
   ]
 }
