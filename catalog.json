@@ -1,0 +1,35 @@
+{
+  "apps": [
+    {
+      "packageName": "com.idkserver.tensortycoon",
+      "name": "TensorTycoon",
+      "tagline": "Baue und skaliere dein eigenes KI-Rechenzentrum",
+      "description": "Starte mit einer einzigen Workstation und baue Schritt für Schritt dein globales KI-Rechenzentrum auf. Investiere in moderne Beschleuniger, optimiere Energie- und Kühlsysteme, trainiere immer größere Modelle und dominiere die Benchmark-Ranglisten.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_2.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_3.png"
+      ],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von TensorTycoon\n- Vollständiger Upgrade-Baum für GPUs, TPUs und Kühlung\n- Offline-Fortschritt und Cloud-kompatible Speicherstände",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/tensortycoon-v1.0.0/tensortycoon-v1.0.0.apk"
+    },
+    {
+      "packageName": "com.idkserver.appstore",
+      "name": "idkAppStore",
+      "tagline": "Der offizielle Material-You-Store für idkServer Apps",
+      "description": "idkAppStore ist der native Android-Store für alle Apps von idkServer. Durchsuche den aktuellen Katalog, erkenne verfügbare Updates automatisch über den Android PackageManager und installiere neue Versionen – inklusive Self-Updates – direkt aus der App.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_1.png",
+        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_2.png"
+      ],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von idkAppStore\n- Material 3 mit Dynamic Colors (Material You) für Android 17\n- In-App-APK-Downloader mit Fortschrittsbalken und PackageInstaller.Session-API\n- Automatische Update-Erkennung und Self-Update-Unterstützung",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/appstore-v1.0.0/idkAppStore-v1.0.0.apk"
+    }
+  ]
+}
