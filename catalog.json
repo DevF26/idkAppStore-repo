@@ -1,148 +1,200 @@
 {
   "apps": [
     {
-      "packageName": "com.idkserver.appstore",
+      "packageName": "idk.franekporombka.idkid",
+      "name": "idkID",
+      "tagline": "Dein zentrales idkServer-Konto mit Username, Profilbild & Cloud-Sync",
+      "description": "idkID ist das Google-Konto für das gesamte idkServer-Ökosystem. Melde dich einmal kostenlos an, wähle deinen eindeutigen @username und ein Profilbild (oder einen der 8 idkAurora-Avatare), wechsle blitzschnell zwischen mehreren Konten und synchronisiere deine App-Daten sicher über Firebase.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkid/icon.png",
+      "screenshots": [],
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "changelog": "- Erstveröffentlichung von idkID im idkAurora-Design\n- Einheitlicher SSO-ContentProvider für alle idkServer-Apps\n- Multi-Account-Switching, @username, 256×256 Profilbild & kostenloser Cloud-Sync",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkid-v1.0.0/idkID-v1.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.appstore",
       "name": "idkAppStore",
-      "tagline": "Der offizielle Material-You-Store für idkServer Apps",
+      "tagline": "Der offizielle idkAurora-Store für alle idkServer-Apps",
       "description": "idkAppStore ist der native Android-Store für alle Apps von idkServer. Durchsuche den aktuellen Katalog, erkenne verfügbare Updates automatisch über den Android PackageManager und installiere neue Versionen – inklusive Self-Updates – direkt aus der App.",
-      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkappstore/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_1.png",
         "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_2.png",
         "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/appstore/screenshot_3.png"
       ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von idkAppStore\n- Material 3 mit Dynamic Colors (Material You) für Android 17\n- In-App-APK-Downloader mit Fortschrittsbalken und PackageInstaller.Session-API\n- Automatische Update-Erkennung und Self-Update-Unterstützung",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/appstore-v1.0.0/idkAppStore-v1.0.0.apk"
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- Komplett-Redesign in der idkAurora 4-Farben-Designsprache\n- Neues Icon, einheitlicher Startscreen & idkID-Konto-Popup\n- Neuer Package-Name: idk.franekporombka.appstore",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/appstore-v2.0.0/idkAppStore-v2.0.0.apk"
     },
     {
-      "packageName": "com.idkserver.tensortycoon",
+      "packageName": "idk.franekporombka.tensortycoon",
       "name": "TensorTycoon!",
       "tagline": "Baue Silizium, skaliere 19\"-Racks & dominiere die KI-Arena",
-      "description": "Native Android-Neuauflage von TensorTycoon! in Kotlin & Jetpack Compose mit Material Design 3 Expressive. Bestücke animierte 19\"-Server-Racks mit GPUs, TPUs, RAM und Kühlung, entwirf eigene 14nm- bis 2nm-KI-Chips im interaktiven Silicon Studio (Hardware, Die Shot & Thermal), trainiere Foundation-Modelle und tritt in Echtzeit-Benchmarks gegen Konkurrenten an.",
+      "description": "Native Android-Neuauflage von TensorTycoon! in Kotlin & Jetpack Compose mit idkAurora-Design. Bestücke animierte 19\"-Server-Racks mit GPUs, TPUs, RAM und Kühlung, entwirf eigene 14nm- bis 2nm-KI-Chips im Silicon Studio und tritt in KI-Benchmarks an.",
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/tensortycoon/screenshot_3.png"
-      ],
-      "versionName": "3.1.1",
-      "versionCode": 11,
-      "changelog": "- Native Android-Version (Kotlin & Jetpack Compose, Material 3 Expressive)\n- Interaktive 19\"-EIA-310-Server-Racks, Echtzeit-Telemetrie & Live-Inferenz-Traffic\n- Custom Silicon Studio mit Hardware-Ansicht, Die Shot, Thermal-Map & Lithografie-Nodes\n- Cloud-Sync, B2B-Verträge, KI-Arena-Battles & Offline-Fortschritt",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/tensortycoon-v3.1.1/TensorTycoon-v3.1.1.apk"
+      "screenshots": [],
+      "versionName": "4.0.0",
+      "versionCode": 12,
+      "changelog": "- idkAurora-Designsprache, neues Icon & einheitlicher Startscreen\n- idkID-Konto-Popup & Cloud-Sync-Integration\n- Neuer Package-Name: idk.franekporombka.tensortycoon",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/tensortycoon-v4.0.0/TensorTycoon-v4.0.0.apk"
     },
     {
-      "packageName": "com.idkserver.idknoises",
+      "packageName": "idk.franekporombka.idknoises",
       "name": "idkNoises",
       "tagline": "48-kHz-Klangwelten für Fokus, Schlaf, Brain Reset & Gym Hardtekk",
-      "description": "idkNoises ist eine native Android-Audio-App von idkServer mit mathematisch in Echtzeit synthetisierten 48-kHz-Klangwelten – von Fokus-, Ruhe-, Schlaf- und 3D-ASMR-Räumen über HearID-Gehörkalibrierung und Brain Reset (432 Hz Golden Ratio, Binaural, Isochron & 8D) bis zur prozeduralen Gym-Hardtekk-Engine mit PR-Drop.",
+      "description": "idkNoises ist eine native Android-Audio-App von idkServer mit mathematisch in Echtzeit synthetisierten 48-kHz-Klangwelten – von Fokus-, Ruhe-, Schlaf- und 3D-ASMR-Räumen über HearID-Gehörkalibrierung und Brain Reset bis zur prozeduralen Gym-Hardtekk-Engine.",
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idknoises/screenshot_3.png"
-      ],
-      "versionName": "0.2.0",
+      "screenshots": [],
+      "versionName": "1.0.0",
+      "versionCode": 3,
+      "changelog": "- idkAurora-Redesign, neues Icon & einheitlicher Startscreen\n- idkID-Konto-Popup mit Klangprofil-Cloud-Sync\n- Neuer Package-Name: idk.franekporombka.idknoises",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idknoises-v1.0.0/idkNoises-v1.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.g3studio",
+      "name": "G3Studio",
+      "tagline": "Lokales KI-Bildstudio für Google Tensor G3 (LiteRT & ONNX)",
+      "description": "Erzeuge KI-Bilder direkt lokal auf dem Smartphone mit Tensor G3 NPU/GPU-Beschleunigung, Hugging-Face-Modell-Assistent und Galerie.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/g3studio/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
       "versionCode": 2,
-      "changelog": "- Neue prozedurale 48-kHz-Gym-Hardtekk-Engine (Ost-Tekk-Kick, Offbeat-Bass, 909-Drums, Acid 303 & PR-Drop)\n- Brain Reset Sounds integriert (PCM-Binaural, Isochron, 432 Hz Golden Ratio, 8D-Raumklang & Cymatics-Visualizer)\n- Neues Google-White-UI-Redesign mit klaren Akzentfarben\n- 100 % lokal synthetisierte Fokus-, Ruhe-, Schlaf- & ASMR-Klangwelten mit HearID-Kalibrierung",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idknoises-v0.2.0/idkNoises-v0.2.0.apk"
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Integration\n- Neuer Package-Name: idk.franekporombka.g3studio",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/g3studio-v2.0.0/G3Studio-v2.0.0.apk"
     },
     {
-      "packageName": "com.idkserver.idkjetsim",
-      "name": "idkJetSim",
-      "tagline": "3D-Kampfjet-Flugsimulator mit Flugzeugträger, Hangar & KI-Funk",
-      "description": "Starte per EMALS-Katapult vom Flugzeugträger CVN-78 oder von der Küsten-Airbase in eine prozedurale Fjord-Welt. Steuere 16 Kampfjets mit 7 Lackierungen (u. a. JAS 39E Gripen, EF2000, F-14D, F/A-18E), nutze 3D-Cockpit, Kampf-HUD, Radar, Raketen, Flares, Missionen sowie optionalen NATO-ATC-/AWACS-KI-Funk per Gemini Live.",
-      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/screenshot_3.png"
-      ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von idkJetSim (arm64-v8a)\n- 16 Kampfjets, 7 Lackierungen, Flugzeugträger CVN-78 & Küsten-Airbase\n- Missionen, Freiflug, Kampf-HUD, Radar, Waffen & 3D-Cockpit\n- Optionaler NATO-ATC-/AWACS-Funk via Gemini Live & Cloud-Speicherstand",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkjetsim-v1.0.0/idkJetSim-v1.0.0.apk"
-    },
-    {
-      "packageName": "dev.goodpixel.app",
-      "name": "GoodPixel",
-      "tagline": "Die modulare Anpassungs-Suite für Google Pixel – ganz ohne Root",
-      "description": "GoodPixel bringt beliebte Power-User-Anpassungen im nativen Material-You-Design auf Pixel-Smartphones: Seitenpanels (Apps, Split-Paare, Smart Tools & Rechner), Lockscreen & NowBar (Live-Kapsel für Medien, Timer & Laden), QuickStar (Statusleisten-Icons & Power-Tiles) sowie Sound Assistant (Lautstärke-Overlay, App-Profile & Live-Mixer) über Bedienungshilfen und optional Shizuku.",
-      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/screenshot_3.png"
-      ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von GoodPixel (signierter Release-Build)\n- 4 Kern-Module: Seitenpanels, Lockscreen & NowBar, QuickStar und Sound Assistant\n- Live-Vorschau für NowBar-Kapsel & Material-You-Lautstärke-Overlay\n- Läuft komplett ohne Root mit Bedienungshilfe & optionaler Shizuku-Unterstützung",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/goodpixel-v1.0.0/GoodPixel-v1.0.0.apk"
-    },
-    {
-      "packageName": "com.franek.gemoreo",
+      "packageName": "idk.franekporombka.spark8",
       "name": "Spark8",
       "tagline": "Dein schneller Gemini- & Gemma-KI-Assistent für Chat & Live-Voice",
-      "description": "Spark8 kombiniert Text-Chat (u. a. Gemma 4 & Gemini über deinen eigenen Google-AI-Studio-Key) mit Echtzeit-Voice-Gesprächen, Live-Übersetzung und Transkription. Erstelle eigene Sparks (Personas & System-Prompts), analysiere Fotos und PDFs, nutze den Entscheidungs-Helfer und starte Spark8 direkt als System-Assistent, Quick-Settings-Tile oder Homescreen-Widget.",
+      "description": "Spark8 kombiniert Text-Chat mit Echtzeit-Voice-Gesprächen, Live-Übersetzung, Transkription, anpassbaren Sparks und Foto-/PDF-Analyse.",
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/spark8/screenshot_3.png"
-      ],
-      "versionName": "1.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von Spark8 (signierter Release-Build)\n- KI-Chat mit eigenem Google AI Studio API-Key, Markdown & Foto-/PDF-Analyse\n- Live-Voice-Modus (Gespräch, Übersetzen & Transkript) mit Stimmenauswahl\n- Anpassbare Sparks (Personas), Schnell-Check, Quick-Settings-Tile & Widget",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/spark8-v1.0/Spark8-v1.0.apk"
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Integration\n- Neuer Package-Name: idk.franekporombka.spark8",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/spark8-v2.0.0/Spark8-v2.0.0.apk"
     },
     {
-      "packageName": "de.teeneid.wallet",
+      "packageName": "idk.franekporombka.goodpixel",
+      "name": "GoodPixel",
+      "tagline": "Die modulare Anpassungs-Suite für Google Pixel – ganz ohne Root",
+      "description": "Seitenpanels, Lockscreen & NowBar, QuickStar und Sound Assistant im einheitlichen idkAurora-Design für Pixel-Smartphones.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/goodpixel/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Integration\n- Neuer Package-Name: idk.franekporombka.goodpixel",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/goodpixel-v2.0.0/GoodPixel-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.idkbanksim",
+      "name": "idkBankSim",
+      "tagline": "Chaos-Bank-Simulation mit Druckerei, Karten-Designer & Verträgen",
+      "description": "Gründe deine eigene Bank, drucke Scheine, gib Karten an idkWallet aus und meistere chaotische Events.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkbanksim/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Icon, Startscreen, idkID-Sync & aktualisierte idkWallet-Verknüpfung\n- Neuer Package-Name: idk.franekporombka.idkbanksim",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkbanksim-v2.0.0/idkBankSim-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.idkwallet",
+      "name": "idkWallet",
+      "tagline": "Digitale Karten-Wallet als Begleit-App zu idkBankSim",
+      "description": "Sammle und nutze deine in idkBankSim erstellten Karten, sammle Boni und zahle Gewinne direkt zurück in deine Bank.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkwallet/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Icon, Startscreen, idkID-Sync & aktualisierte idkBankSim-Verknüpfung\n- Neuer Package-Name: idk.franekporombka.idkwallet",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkwallet-v2.0.0/idkWallet-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.idkdoodle",
+      "name": "idkDoodle",
+      "tagline": "Interaktives Haustier-Studio mit Zeichnen, Training & NFC-Sharing",
+      "description": "Erschaffe und pflege deinen digitalen Begleiter, baue Häuser, trainiere Skills und teile Pets mit Freunden.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkdoodle/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Integration\n- Neuer Package-Name: idk.franekporombka.idkdoodle",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkdoodle-v2.0.0/idkDoodle-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.teeneid",
       "name": "TEENeID",
       "tagline": "Verschlüsselte Ausweis- & Gesundheitskarten-Wallet mit NFC & Biometrie",
-      "description": "TEENeID speichert digitale Kopien von Personalausweis, Reisepass und elektronischer Gesundheitskarte (eGK) lokal und verschlüsselt auf deinem Gerät. Liest ePassport-/ICAO-9303-Chips per NFC sowie MRZ-Zeilen und QR-/Barcodes über die Kamera, bietet einen schnellen Altersnachweis (14+/16+/18+), verschlüsselte Backups sowie Biometrie- & Screenshot-Schutz.",
+      "description": "TEENeID speichert digitale Kopien von Ausweisen und eGK lokal und verschlüsselt auf deinem Gerät mit Biometrie- & FLAG_SECURE-Schutz.",
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/teeneid/screenshot_3.png"
-      ],
-      "versionName": "1.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von TEENeID (signierter Release-Build)\n- Digitale Kartenansichten für Personalausweis, Reisepass & Krankenkassenkarten (eGK)\n- NFC-Auslesung (ICAO 9303), Kamera-MRZ-/Barcode-Scanner & Unterschriften-Pad\n- Altersnachweis-Ansicht, verschlüsselter Backup-Export/Import, Biometrie- & FLAG_SECURE-Schutz",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/teeneid-v1.0/TEENeID-v1.0.apk"
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Integration (Ausweisdaten bleiben strikt lokal!)\n- Neuer Package-Name: idk.franekporombka.teeneid",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/teeneid-v2.0.0/TEENeID-v2.0.0.apk"
     },
     {
-      "packageName": "com.franekporombka.kitolino",
-      "name": "Kitolino",
-      "tagline": "Kontrastreicher E-Ink-Launcher & EPUB-Reader mit Calibre-OPDS-Sync",
-      "description": "Kitolino ist ein schlanker, für E-Ink-Displays (z. B. Tolino Shine 3) optimierter Launcher und E-Book-Reader in klarem Schwarz-Weiß. Verwalte deine lokale EPUB-Bibliothek mit Lesefortschritt, Filtern und Sortierung, synchronisiere Bücher kabellos per Calibre-OPDS im WLAN und steuere Beleuchtung, WLAN, E-Ink-Refresh und installierte Apps direkt über die Schnelleinstellungen.",
-      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/screenshot_3.png"
-      ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von Kitolino (signierter Release-Build)\n- E-Ink-optimierte Bibliothek mit Zuletzt-gelesen-Karte, Filtern & Sortierung\n- Integrierter EPUB-Reader, lokaler Bibliotheks-Scanner & Calibre-WLAN-Sync (OPDS)\n- Schnelleinstellungen für Frontlight, WLAN, E-Ink-Refresh & App-Drawer",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/kitolino-v1.0.0/Kitolino-v1.0.0.apk"
-    },
-    {
-      "packageName": "com.boellershop.app",
+      "packageName": "idk.franekporombka.boellershop",
       "name": "BÖLLER-SHOP",
       "tagline": "Silvester-Shop-Tycoon im Neon-Hinterhof-Container (28.–31. Dez)",
-      "description": "Führe deinen eigenen Hinterhof-Container für Feuerwerk an den vier Verkaufstagen vom 28. bis 31. Dezember. Bediene ungeduldige Silvester-Kunden mit D-Böllern, Kanonenschlägen, Goldregen-Raketen, Mega-Batterien und illegalen Granaten, halte bei plötzlichen Polizeikontrollen 3 Sekunden lang die Stahlklappe zum Schmuggel-Versteck gedrückt und investiere deine Einnahmen nach jedem Tag in neue Artikel und Upgrades.",
+      "description": "Führe deinen eigenen Feuerwerks-Container an den vier Verkaufstagen mit Kunden, Polizei-Events und Upgrades.",
       "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/boellershop/icon.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/boellershop/screenshot_1.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/boellershop/screenshot_2.png",
-        "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/boellershop/screenshot_3.png"
-      ],
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "changelog": "- Erstveröffentlichung von BÖLLER-SHOP (signierter Release-Build)\n- Silvester-Shop-Tycoon im dunklen Neon-Hinterhof-Container-Look (28.–31. Dez + Endlos-Nachtschicht)\n- Kunden-Bestellungen (1–4 Artikel), Geduldsbalken, 4-Slot-Warenkorb & Sound-/Vibrations-Feedback\n- Polizei-Events mit Blinklicht und 3-Sekunden-„Schmuggel verstecken“-Mechanik für illegale Granaten\n- Upgrade-Shop für schnelleres Kassieren, mehr Geduld, Neon-Deko & neue Feuerwerks-Artikel",
-      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/boellershop-v1.0.0/BoellerShop-v1.0.0.apk"
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Designsprache, neues Icon, Startscreen & idkID-Highscore-Sync\n- Neuer Package-Name: idk.franekporombka.boellershop",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/boellershop-v2.0.0/BoellerShop-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.kitolino",
+      "name": "Kitolino",
+      "tagline": "Kontrastreicher E-Ink-Launcher & EPUB-Reader mit Calibre-OPDS-Sync",
+      "description": "Für E-Ink-Displays (z. B. Tolino Shine 3) optimierter Launcher und EPUB-Reader in klarem Schwarz-Weiß.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/kitolino/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- Neues S/W E-Ink-Icon & ghostingfreier Startscreen\n- Neuer Package-Name: idk.franekporombka.kitolino",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/kitolino-v2.0.0/Kitolino-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.idkedrive",
+      "name": "idk-eDrive",
+      "tagline": "Elektroauto-Simulation in Godot 4.8",
+      "description": "Steuere verschiedene E-Fahrzeuge mit realistischer Dynamik, cockpitartigen UI-Elementen und idkID-Cloud-Speicherstand.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkedrive/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Icon, einheitlicher Startscreen & idkID-Cloud-Client\n- Neuer Package-Name: idk.franekporombka.idkedrive",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkedrive-v2.0.0/idk-eDrive-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.idkjetsim",
+      "name": "idkJetSim",
+      "tagline": "3D-Kampfjet-Flugsimulator mit Flugzeugträger, Hangar & KI-Funk",
+      "description": "Starte vom Flugzeugträger CVN-78 in eine prozedurale Fjord-Welt mit 16 Kampfjets, Radar, Raketen, KI-Funk und idkID-CloudSave.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/idkjetsim/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "changelog": "- idkAurora-Icon, einheitlicher Startscreen & aktivierte Firebase/idkID CloudSave-Anbindung\n- Neuer Package-Name: idk.franekporombka.idkjetsim",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/idkjetsim-v2.0.0/idkJetSim-v2.0.0.apk"
+    },
+    {
+      "packageName": "idk.franekporombka.warnworld",
+      "name": "Warnworld: Pico's Odyssey",
+      "tagline": "2.5D-Abenteuer mit Level-Editor & Online-Co-op",
+      "description": "Erkunde Warnworld mit Pico, baue eigene Level im Editor und spiele lokal oder online im Co-op über idkID/Firebase.",
+      "iconUrl": "https://raw.githubusercontent.com/DevF26/idkAppStore-repo/main/assets/warnworld/icon.png",
+      "screenshots": [],
+      "versionName": "2.0.0",
+      "versionCode": 200,
+      "changelog": "- idkAurora-Icon, einheitlicher Startscreen & aktivierte Firebase/idkID-Anbindung\n- Neuer Package-Name: idk.franekporombka.warnworld",
+      "apkUrl": "https://github.com/DevF26/idkAppStore-repo/releases/download/warnworld-v2.0.0/Warnworld-v2.0.0.apk"
     }
   ]
 }
